@@ -24,11 +24,14 @@ Agents describe what they want ("make a reel from these 8 photos, price 4.2M, my
 
 ## Install for an agent
 
-1. Download `expora-editing-skill.zip` from the latest release (or build it: `bash build.sh` → `dist/`).
-2. **Claude app (claude.ai / desktop):** upload the zip in Claude's Skills settings.
-   **Claude Code:** unzip into `~/.claude/skills/` so the path is `~/.claude/skills/expora-editing-skill/SKILL.md`.
-3. Optional: enable the Higgsfield connector in Claude for AI features (uses Higgsfield credits).
-4. First time, ask Claude: "check my editing setup". It runs `doctor.sh` and `setup.sh`. On a Mac without Homebrew, the agent installs Homebrew once (it asks for the Mac password).
+**Claude Code (or Claude desktop with a local folder):** clone/download this repo, open it in Claude and say **"install it"**. Claude reads `CLAUDE.md`, runs `install.sh` (copies the skill to `~/.claude/skills/` and installs ffmpeg, Node, Whisper, Playwright, etc. via Homebrew), and reports what's ready.
+
+**Claude app (claude.ai / desktop chat):** the repo can't install itself there. Upload `dist/expora-editing-skill.zip` (build with `bash build.sh`) in Claude's Skills settings once. Then say "install the editing tools" and Claude sets up its workspace.
+
+On a Mac without Homebrew, the agent pastes one command into Terminal once (it asks for the Mac password). For AI photo animation, enable the Higgsfield connector in Claude.
+
+## Then: just send the materials
+Send the photos/clips plus the listing details and say what you want. Claude asks once for anything missing, then makes the video.
 
 ## Example requests
 - "Make a vertical reel from these photos. 3BR villa, Al Raha Beach, AED 4.2M, 3 beds 4 baths 3,450 sq ft, pool and sea view. Agent: Sara, +971 ..."
