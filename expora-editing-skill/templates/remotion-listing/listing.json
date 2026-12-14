@@ -1,0 +1,18 @@
+{
+  "headline": "3 Bedroom Villa",
+  "location": "Al Raha Beach, Abu Dhabi",
+  "price": "AED 4,200,000",
+  "specs": ["3 Beds", "4 Baths", "3,450 sq ft"],
+  "highlights": ["Private pool", "Sea view", "Ready to move in"],
+  "photos": ["photos/1.jpg", "photos/2.jpg", "photos/3.jpg"],
+  "photoCaptions": ["", "Open-plan living", "Master suite"],
+  "secondsPerPhoto": 2.6,
+  "agent": { "name": "Agent Name", "title": "Property Consultant", "phone": "+971 50 000 0000", "photo": "" },
+  "brand": { "primary": "#0E1A2B", "accent": "#C9A227", "text": "#FFFFFF", "logo": "", "font": "Montserrat" },
+  "cta": "Book a viewing",
+  "music": "",
+  "musicVolume": 0.35,
+  "voiceover": "",
+  "captions": "",
+  "rtl": false
+}

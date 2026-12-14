@@ -1,0 +1,26 @@
+{
+  "name": "expora-remotion-listing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Props-driven property listing reels + animated captions (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:reel": "remotion render Listing out/listing-reel.mp4 --props=listing.json",
+    "render:landscape": "remotion render ListingLandscape out/listing-landscape.mp4 --props=listing.json",
+    "render:captions": "remotion render CaptionedVideo out/captioned.mp4 --props=captioned.json",
+    "still": "remotion still Listing out/cover.png --props=listing.json --frame=45"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^5.3.1",
+    "@fontsource/montserrat": "^5.3.1",
+    "@remotion/cli": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.0",
+    "typescript": "5.9.3"
+  }
+}

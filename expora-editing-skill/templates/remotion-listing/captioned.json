@@ -1,0 +1,7 @@
+{
+  "video": "clips/talk.mp4",
+  "captions": "captions/talk.words.json",
+  "style": { "font": "Montserrat", "size": 78, "color": "#FFFFFF", "highlight": "#C9A227", "position": "bottom", "wordsPerPage": 4 },
+  "logo": "",
+  "rtl": false
+}
